@@ -1,0 +1,84 @@
+{
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "voice_name": "真人播客女",
+  "subtitle_policy": {
+    "version": 1,
+    "max_lines": 1,
+    "max_chars": 11,
+    "punctuation": false,
+    "auto_wrap": false,
+    "continuous_frames": true,
+    "preferred_terms": [
+      "家大业大酒",
+      "上涨酒礼盒",
+      "上涨礼盒",
+      "上涨酒",
+      "大富大贵",
+      "糯高粱",
+      "贵州遵义",
+      "酱香型白酒",
+      "一箱",
+      "双瓶装",
+      "直播间",
+      "配料表",
+      "小金瓶",
+      "高粱",
+      "小麦",
+      "原料表",
+      "五十三度",
+      "五百毫升",
+      "玻璃瓶",
+      "礼盒装",
+      "水晶礼盒装",
+      "酱香型",
+      "贵州",
+      "自产自销",
+      "品牌自营",
+      "线上线下",
+      "中间商",
+      "明星代言",
+      "送礼",
+      "价格",
+      "礼盒",
+      "正装",
+      "活动价",
+      "点头像",
+      "下方链接"
+    ]
+  },
+  "subtitle_jianying_ui": {
+    "font_name": "字由简宋",
+    "font_resource_id": "7503750223118847271",
+    "font_path": "",
+    "font_size": 10,
+    "color": "#FFFFFF",
+    "scale_percent": 110,
+    "position": {
+      "x": 0,
+      "y": -400
+    },
+    "shadow": {
+      "enabled": true,
+      "color": "#000000",
+      "opacity_percent": 90,
+      "blur_percent": 7,
+      "distance": 5,
+      "angle_degrees": -45
+    }
+  },
+  "watermark": {
+    "path": "assets/warning.png",
+    "sha256": "ebea741df5c415cc0f6b4b3de8afb7f6968ef84442a08851e8b47c3b69aab847",
+    "original_size": [
+      1440,
+      2562
+    ],
+    "fit": "center_cover_preserve_aspect_ratio",
+    "track": "top_video",
+    "duration": "full_timeline"
+  }
+}

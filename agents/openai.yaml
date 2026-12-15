@@ -1,0 +1,4 @@
+interface:
+  display_name: "剪映商品混剪"
+  short_description: "从文案送审到配音字幕和混音，交付竖屏成片与多时间线剪映草稿"
+  default_prompt: "用 $jianying-product-mix 按本批素材、商品信息和活动制作抖音竖屏混剪，先给我审文案。"

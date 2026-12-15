@@ -1,0 +1,21 @@
+# Only ship source files, documentation and the standard overlay.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/SKILL.md
+!/agents/
+!/agents/openai.yaml
+!/assets/
+!/assets/warning.png
+!/references/
+!/references/*.md
+!/scripts/
+!/scripts/*.py
+!/scripts/settings.json
+!/examples/
+!/examples/review/
+!/examples/review/job.json
+!/tests/
+!/tests/test_*.py

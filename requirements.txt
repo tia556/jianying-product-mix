@@ -1,0 +1,6 @@
+# Core local rendering and mixing. Optional speech recognition is documented in README.md.
+numpy>=1.26
+Pillow>=10
+scipy>=1.11
+soundfile>=0.12
+pyloudnorm>=0.1.1
